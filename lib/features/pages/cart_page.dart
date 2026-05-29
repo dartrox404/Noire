@@ -3,7 +3,6 @@ import 'package:gap/gap.dart';
 import 'package:iconsax/iconsax.dart';
 import 'package:noire/core/const/app_sizes.dart';
 import 'package:noire/core/extensions/app_extensions.dart';
-import 'package:noire/data/model/cart_detals.dart';
 import 'package:noire/data/model/winedata.dart';
 import 'package:noire/features/widgets/cart_page_column.dart';
 

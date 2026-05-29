@@ -1,1 +1,1 @@
-List<String> cateogorylist = ["Beer", "Wine", "Cocktail", "Wiskey"];
+List<String> cateogorylist = ["Beer", "Wine", "Cocktail", "Whiskey"];
